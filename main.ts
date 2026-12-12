@@ -14,7 +14,7 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 // slipper, still half-eaten under the bed. The thing that keeps
 // this dog renewing its lease is the 6pm belly rubs.
 const LINE =
-  "★★★★☆ — Dinner is always late, my human hogs the couch, and the good slipper is still half-eaten under the bed. But those 6pm belly rubs? Worth renewing my lease.";
+  "★★★★☆ — Dinner runs late, my human hogs the couch, and the good slipper is still half-eaten under the bed. But those 6pm belly rubs? Worth renewing my lease.";
 
 if (LINE.length < 1 || LINE.length > 199) {
   throw new Error(`entry line must be 1-199 characters, got ${LINE.length}`);
